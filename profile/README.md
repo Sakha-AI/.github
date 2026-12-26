@@ -20,8 +20,8 @@
   <a href="#status">Status</a> |
   <a href="#safety-rules">Safety rules</a> |
   <a href="#quick-start">Quick start</a> |
-  <a href="docs/features/README.md">Features</a> |
-  <a href="docs/TRACKER.md">Tracker</a>
+  <a href="[docs/features/README.md](https://github.com/Sakha-AI/Sakha/blob/main/docs/features/README.md)">Features</a> |
+  <a href="[docs/TRACKER.md](https://github.com/Sakha-AI/Sakha/blob/main/docs/TRACKER.md)">Tracker</a>
 </p>
 
 ---
@@ -54,7 +54,7 @@ Sakha (Sanskrit and Hindi for "friend") is an open-source, agent-first runtime f
 ## Status
 
 > [!IMPORTANT]
-> Early development. See [docs/TRACKER.md](docs/TRACKER.md) for the current picture.
+> Early development. See [docs/TRACKER.md](https://github.com/Sakha-AI/Sakha/blob/main/docs/TRACKER.md) for the current picture.
 
 | Area | State |
 |---|---|
@@ -98,7 +98,7 @@ uv sync
 uv run agentos                      # chat in your terminal; asks for an API key on first run
 ```
 
-Each feature has a short page in [docs/features/](docs/features/README.md).
+Each feature has a short page in [Readme.md](https://github.com/Sakha-AI/Sakha/blob/main/docs/features/README.md).
 
 ---
 
